@@ -20,6 +20,11 @@ CHANGE    | Änderung des Ablaufs, Verarbeitung oder Bedienung
 
 ## Version 12
 
+### Version 12.0.15 1201 (24. August 2026)
+
+#### Schnittstellen
+
+* NEW: `NIE` Freigabe der Statistikschnittstelle für 2026 [Anleitung](https://doc.ls.stueber.de/niedersachsen/einstieg/)
 
 ### Version 12.0.14 1201 (13. August 2026)
 
