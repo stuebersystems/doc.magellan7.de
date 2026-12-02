@@ -20,6 +20,12 @@ CHANGE    | Änderung des Ablaufs, Verarbeitung oder Bedienung
 
 ## Version 12
 
+### Version 12.0.16 1201 (noch nicht veröffentlicht)
+
+#### Schnittstellen
+
+* CHANGE: `SAC` Anpassung der Statistikschnittstelle für SAXSVS
+
 ### Version 12.0.15 1201 (24. August 2026)
 
 #### Schnittstellen
