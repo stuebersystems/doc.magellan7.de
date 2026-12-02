@@ -20,7 +20,7 @@ CHANGE    | Änderung des Ablaufs, Verarbeitung oder Bedienung
 
 ## Version 12
 
-### Version 12.0.16 1201 (noch nicht veröffentlicht)
+### Version 12.0.16 1201 (02. Dezember 2026)
 
 #### Schnittstellen
 
