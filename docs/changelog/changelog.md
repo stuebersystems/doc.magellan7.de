@@ -20,6 +20,14 @@ CHANGE    | Änderung des Ablaufs, Verarbeitung oder Bedienung
 
 ## Version 12
 
+### Version 12.0.17 1202 (noch nicht veröffentlicht)
+
+#### Schnittstellen
+
+* CHANGE: `SAC` Anpassung der Statistikschnittstelle für SAXSVS
+* NEW: `Ansicht Schüler > Zeugnisse > Enbrea Leistungen` Enbrea Leistungen können jetzt auch gelöscht werden.
+
+
 ### Version 12.0.16 1201 (02. Dezember 2026)
 
 #### Schnittstellen
