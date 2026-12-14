@@ -20,7 +20,7 @@ CHANGE    | Änderung des Ablaufs, Verarbeitung oder Bedienung
 
 ## Version 12
 
-### Version 12.0.17 1202 (noch nicht veröffentlicht)
+### Version 12.0.17 1202 (14. Dezember 2026)
 
 #### Magellan Schulverwaltung
 
