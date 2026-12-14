@@ -22,10 +22,17 @@ CHANGE    | Änderung des Ablaufs, Verarbeitung oder Bedienung
 
 ### Version 12.0.17 1202 (noch nicht veröffentlicht)
 
+#### Magellan Schulverwaltung
+
+* NEW: `Ansicht Schüler > Zeugnisse > Enbrea Leistungen` Enbrea Leistungen können jetzt auch gelöscht werden.
+
 #### Schnittstellen
 
 * CHANGE: `SAC` Anpassung der Statistikschnittstelle für SAXSVS
-* NEW: `Ansicht Schüler > Zeugnisse > Enbrea Leistungen` Enbrea Leistungen können jetzt auch gelöscht werden.
+
+#### Skripte
+
+* NEW: `SAC-BGY-2025.dws` Neues Oberstufenskript gemäß  Schulordnung Berufliche Gymnasien vom 31. Juli 2024 i.d.F. vom 9. April 2025
 
 
 ### Version 12.0.16 1201 (02. Dezember 2026)
