@@ -20,6 +20,17 @@ CHANGE    | Änderung des Ablaufs, Verarbeitung oder Bedienung
 
 ## Version 12
 
+
+### Version 12.0.18 1203 (noch nicht veröffentlicht)
+
+#### Magellan Schulverwaltung
+
+* CHANGE: `Extras > Schlüsselverzeichnisse > Bewertungsprofile` Beim Bewertungeintrag ist das Feld `Bezeichnung` auf 300 Zeichen erweitert worden.
+
+#### Schnittstellen
+
+* CHANGE: `SAC` Anpassung der Statistikschnittstelle für SAXSVS
+
 ### Version 12.0.17 1202 (14. Dezember 2026)
 
 #### Magellan Schulverwaltung
