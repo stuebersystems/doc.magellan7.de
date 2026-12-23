@@ -31,6 +31,10 @@ CHANGE    | Änderung des Ablaufs, Verarbeitung oder Bedienung
 
 * CHANGE: `SAC` Anpassung der Statistikschnittstelle für SAXSVS
 
+#### Skripte
+
+* CHANGE: `Schüler einschulen.dws` Ergänzung bei der Zusammenführung von Bewerbern zu bestehenden Schülern, die ehemalige Schüler der Schule sind.
+
 ### Version 12.0.17 1202 (14. Dezember 2026)
 
 #### Magellan Schulverwaltung
