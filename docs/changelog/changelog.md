@@ -25,7 +25,7 @@ CHANGE    | Änderung des Ablaufs, Verarbeitung oder Bedienung
 
 #### Magellan Schulverwaltung
 
-* CHANGE: `Extras > Schlüsselverzeichnisse > Bewertungsprofile` Beim Bewertungeintrag ist das Feld `Bezeichnung` auf 300 Zeichen erweitert worden.
+* CHANGE: `Extras > Schlüsselverzeichnisse > Bewertungsprofile` Beim Bewertungesintrag ist das Feld `Bezeichnung` auf 300 Zeichen erweitert worden.
 
 #### Schnittstellen
 
